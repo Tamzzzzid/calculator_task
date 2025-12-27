@@ -1,0 +1,11 @@
+D:\code\calculator_task\calculator_task\calculator_task\bin\Debug\calculator_task.exe.config
+D:\code\calculator_task\calculator_task\calculator_task\bin\Debug\calculator_task.exe
+D:\code\calculator_task\calculator_task\calculator_task\bin\Debug\calculator_task.pdb
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.csproj.AssemblyReference.cache
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.Form1.resources
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.Properties.Resources.resources
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.csproj.GenerateResource.cache
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.csproj.CoreCompileInputs.cache
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.exe
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.pdb
+D:\code\calculator_task\calculator_task\calculator_task\obj\Debug\calculator_task.exe.config
